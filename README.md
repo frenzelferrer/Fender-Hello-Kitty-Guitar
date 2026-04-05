@@ -1,20 +1,47 @@
-# AquaNova Hero Bundle
+# Fender Hello Kitty Guitar
 
-This bundle contains a production-ready scrollytelling hero section for a Next.js 14+ App Router project.
+A scroll-driven landing page inspired by the **Fender x Hello Kitty guitar**, built with **Next.js**, **React**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
 
-## Included
-- `components/Hero/index.tsx`
-- `components/Hero/HeroCanvas.tsx`
-- `components/Hero/HeroTextOverlays.tsx`
-- `components/Navbar.tsx`
-- `components/Hero/hero.css`
-- `public/images/aquanova/hero/1.png` to `25.png` extracted from the uploaded zip
-- minimal `app/layout.tsx`, `app/globals.css`, and `app/page.tsx` demo shell
+This project features a pink-themed interactive hero section with a frame-by-frame guitar animation, glassmorphism UI, and a playful visual style designed to match the Hello Kitty aesthetic.
 
-## Run
+## Live Preview
+
+View the deployed project here:  
+[Live Site](https://fender-hello-kitty-guitar.netlify.app/)
+
+## Project Overview
+
+This website was created as a themed interactive product showcase for the Fender Hello Kitty guitar. The goal of the project is to present the guitar in a fun, stylish, and visually engaging way using smooth scroll-based animation and modern frontend design.
+
+## Features
+
+- Scroll-driven hero animation
+- Frame-by-frame guitar image sequence
+- Pink Hello Kitty-inspired visual theme
+- Glassmorphism navigation and content panels
+- Responsive layout for desktop and mobile
+- Smooth section-based scrolling
+- Built with modern Next.js app structure
+
+## Tech Stack
+
+- **Next.js**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Framer Motion**
+
+## Sections
+
+- **Hero Section** – animated guitar showcase
+- **Gallery Section** – visual highlights and themed content
+- **Details Section** – additional product presentation and design information
+
+## Local Development
+
+Clone the repository and install dependencies:
+
 ```bash
-npm install framer-motion
+npm install
 npm run dev
 ```
-
-If you already have a project, copy over `components/`, `public/images/aquanova/hero/`, and merge the CSS pieces.
