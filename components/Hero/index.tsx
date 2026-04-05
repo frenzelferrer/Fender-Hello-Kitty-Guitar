@@ -1,18 +1,12 @@
 'use client';
 
 import { useRef } from 'react';
-import { Outfit } from 'next/font/google';
 
 import Navbar from '../Navbar';
 import HeroCanvas from './HeroCanvas';
 import HeroTextOverlays from './HeroTextOverlays';
 
-const outfit = Outfit({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  display: 'swap',
-  variable: '--font-outfit',
-});
+
 
 export default function Hero() {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -21,8 +15,7 @@ export default function Hero() {
     <section
       id="hero"
       ref={sectionRef}
-      className={`${outfit.className} hero-gradient-bg relative isolate h-[500vh] overflow-clip text-[#fff7fb]`}
-      style={{
+className="hero-gradient-bg relative isolate h-[500vh] overflow-clip text-[#fff7fb]"      style={{
         backgroundImage:
           'linear-gradient(135deg, #120b14 0%, #2a1024 45%, #3d1732 100%)',
       }}
