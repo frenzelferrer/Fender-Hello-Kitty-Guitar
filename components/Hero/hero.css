@@ -1,0 +1,38 @@
+:root {
+  --hero-gradient: linear-gradient(135deg, #120b14 0%, #2a1024 45%, #3d1732 100%);
+  --hero-soft-pink: #f59ac2;
+  --hero-bright-pink: #ff4fa3;
+  --hero-off-white: #fff7fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-gradient-bg {
+  background-image: var(--hero-gradient);
+}
+
+.hero-canvas {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: contents, transform;
+}
+
+.hero-scrollbar-none {
+  scrollbar-width: none;
+}
+
+.hero-scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-glow {
+    display: none;
+  }
+}
